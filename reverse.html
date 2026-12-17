@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sort Numbers</title>
+</head>
+
+<body>
+
+    <h1>Number Sorting</h1>
+
+    <button onclick="ascending()">Ascending</button>
+
+    <button onclick="descending()">Descending</button>
+
+    <button onclick="reverseNumbers()">Reverse</button>
+
+    <p id="output"></p>
+
+    <script>
+
+        let numbers = [40, 10, 100, 5, 25, 60];
+
+        function display() {
+
+            document.getElementById("output").innerHTML =
+                numbers.join(", ");
+
+        }
+
+        function ascending() {
+
+            numbers.sort(function (a, b) {
+                return a - b;
+            });
+
+            display();
+
+        }
+
+        function descending() {
+
+            numbers.sort(function (a, b) {
+                return b - a;
+            });
+
+            display();
+
+        }
+
+        function reverseNumbers() {
+
+            numbers.reverse();
+            display();
+
+        }
+
+        display();
+
+    </script>
+
+</body>
+
+</html>
